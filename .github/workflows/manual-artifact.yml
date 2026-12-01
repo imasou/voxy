@@ -32,5 +32,4 @@ jobs:
           name: voxy-artifacts
           path: |
             versions/*/build/libs/*.jar
-          archive: false
           if-no-files-found: error
